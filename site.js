@@ -185,10 +185,10 @@ let artworkIndex=0, artworkCarouselReady=false, artworkTransitionLocked=false, a
   };
 
   const seasonalPortraits = {
-    summer: 'about%20me/summer%20profile.png',
-    fall: 'about%20me/autumn%20profile.png',
-    winter: 'about%20me/winter%20profile.png',
-    spring: 'about%20me/spring%20profile.png'
+    summer: 'about%20me/profile.JPG',
+    fall: 'about%20me/profile.JPG',
+    winter: 'about%20me/profile.JPG',
+    spring: 'about%20me/profile.JPG'
   };
 
   function setSeason(season) {
